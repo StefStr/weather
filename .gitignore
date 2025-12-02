@@ -1,0 +1,7 @@
+# Our gitignore file.
+*.png
+data/
+
+.nfs*q
+*.swap~
+*~
